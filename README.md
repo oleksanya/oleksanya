@@ -35,8 +35,16 @@ I’m a frontend developer working with React and TypeScript. I like building in
 
 ![Langic: React Native and Expo](./assets/project-langic.svg)
 
-A mobile vocabulary app for building a personal word bank and practicing the words you want to remember.
+I’m building Langic for language learners who want to remember words they actually come across, not just study a preset list.
+
+- **The learning flow:** Save a new word or phrase to a personal collection, organize it by topic, and come back to it for review.
+- **What I’ve built so far:** A mobile app foundation in React Native and Expo, backed by a NestJS API and PostgreSQL.
+- **What’s next:** Word lookup, flashcards, and a review flow built around your own vocabulary.
 
 ![OnPause: iOS, WidgetKit, local-first](./assets/project-onpause.svg)
 
-A local-first iOS app that helps you pick up unfinished hobbies and projects. Its Home Screen widget brings a pinned project back into view, shows how much time is left, and lets you start a focus session directly from the widget.
+OnPause is a local-first iOS app for picking up things you’ve already started, from a half-painted miniature to a book or video you want to finish.
+
+- **Pick up where you left off:** Save a next step and a time estimate, then pin one project or a small shortlist to the Home Screen widget.
+- **Make progress in short sessions:** Start a timer from the widget, see it in Dynamic Island, and update the remaining time and progress when you stop.
+- **How it’s built:** React Native and Expo for the app, SQLite for on-device storage, and native Swift extensions for WidgetKit, ActivityKit, and the iOS Share sheet.
