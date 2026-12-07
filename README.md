@@ -6,71 +6,46 @@ I’m a frontend developer working with React and TypeScript. I like building in
 
 ## My Skill Set
 
-<table>
-  <tbody>
-    <tr>
-      <th scope="row" align="left">Frontend</th>
-      <td>
-        <a href="https://react.dev/learn"><img src="./assets/skills/react-tile.svg" alt="React" title="React" width="86" height="61"></a>
-        <a href="https://www.typescriptlang.org/docs/"><img src="./assets/skills/typescript-tile.svg" alt="TypeScript" title="TypeScript" width="86" height="61"></a>
-        <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="./assets/skills/javascript-tile.svg" alt="JavaScript" title="JavaScript" width="86" height="61"></a>
-        <a href="https://angular.dev/"><img src="./assets/skills/angular-tile.svg" alt="Angular" title="Angular" width="86" height="61"></a>
-        <a href="https://learn.microsoft.com/aspnet/core/blazor/"><img src="./assets/skills/blazor-tile.svg" alt="Blazor" title="Blazor" width="86" height="61"></a>
-        <a href="https://vite.dev/guide/"><img src="./assets/skills/vite-tile.svg" alt="Vite" title="Vite" width="86" height="61"></a>
-      </td>
-    </tr>
-    <tr>
-      <th scope="row" align="left">State &amp; Data</th>
-      <td>
-        <a href="https://redux-toolkit.js.org/"><img src="./assets/skills/redux-toolkit-tile.svg" alt="Redux Toolkit" title="Redux Toolkit" width="86" height="61"></a>
-        <a href="https://zustand.docs.pmnd.rs/"><img src="./assets/skills/zustand-tile.svg" alt="Zustand" title="Zustand" width="86" height="61"></a>
-        <a href="https://tanstack.com/"><img src="./assets/skills/tanstack-tile.svg" alt="TanStack" title="TanStack" width="86" height="61"></a>
-      </td>
-    </tr>
-    <tr>
-      <th scope="row" align="left">UI &amp; Styling</th>
-      <td>
-        <a href="https://tailwindcss.com/docs"><img src="./assets/skills/tailwind-tile.svg" alt="Tailwind CSS" title="Tailwind CSS" width="86" height="61"></a>
-        <a href="https://help.syncfusion.com/"><img src="./assets/skills/syncfusion-tile.svg" alt="Syncfusion" title="Syncfusion" width="86" height="61"></a>
-        <a href="https://ui.shadcn.com/docs"><img src="./assets/skills/shadcn-tile.svg" alt="shadcn/ui" title="shadcn/ui" width="86" height="61"></a>
-      </td>
-    </tr>
-    <tr>
-      <th scope="row" align="left">Mobile</th>
-      <td>
-        <a href="https://reactnative.dev/docs/getting-started"><img src="./assets/skills/react-native-tile.svg" alt="React Native" title="React Native" width="86" height="61"></a>
-        <a href="https://docs.expo.dev/"><img src="./assets/skills/expo-tile.svg" alt="Expo" title="Expo" width="86" height="61"></a>
-      </td>
-    </tr>
-    <tr>
-      <th scope="row" align="left">Backend &amp; Databases</th>
-      <td>
-        <a href="https://docs.nestjs.com/"><img src="./assets/skills/nestjs-tile.svg" alt="NestJS" title="NestJS" width="86" height="61"></a>
-        <a href="https://www.mongodb.com/docs/"><img src="./assets/skills/mongodb-tile.svg" alt="MongoDB" title="MongoDB" width="86" height="61"></a>
-      </td>
-    </tr>
-    <tr>
-      <th scope="row" align="left">APIs &amp; Integrations</th>
-      <td>
-        <a href="https://developers.google.com/maps/documentation"><img src="./assets/skills/google-maps-api-tile.svg" alt="Google Maps API" title="Google Maps API" width="99" height="61"></a>
-      </td>
-    </tr>
-    <tr>
-      <th scope="row" align="left">Design &amp; Tooling</th>
-      <td>
-        <a href="https://help.figma.com/"><img src="./assets/skills/figma-tile.svg" alt="Figma" title="Figma" width="86" height="61"></a>
-        <a href="https://platform.claude.com/docs/"><img src="./assets/skills/claude-tile.svg" alt="Claude" title="Claude" width="86" height="61"></a>
-      </td>
-    </tr>
-    <tr>
-      <th scope="row" align="left">Learning</th>
-      <td>
-        <a href="https://learn.microsoft.com/dotnet/"><img src="./assets/skills/net-tile.svg" alt=".NET" title=".NET" width="86" height="61"></a>
-        <a href="https://www.postgresql.org/docs/"><img src="./assets/skills/postgresql-tile.svg" alt="PostgreSQL" title="PostgreSQL" width="86" height="61"></a>
-      </td>
-    </tr>
-  </tbody>
-</table>
+**Frontend & Mobile**
+
+<p>
+  <a href="https://react.dev/learn"><img src="./assets/skills/react-icon.svg" alt="React" title="React" width="83" height="59"></a>
+  <a href="https://www.typescriptlang.org/docs/"><img src="./assets/skills/typescript-icon.svg" alt="TypeScript" title="TypeScript" width="83" height="59"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="./assets/skills/javascript-icon.svg" alt="JavaScript" title="JavaScript" width="83" height="59"></a>
+  <a href="https://angular.dev/"><img src="./assets/skills/angular-icon.svg" alt="Angular" title="Angular" width="83" height="59"></a>
+  <a href="https://learn.microsoft.com/aspnet/core/blazor/"><img src="./assets/skills/blazor-icon.svg" alt="Blazor" title="Blazor" width="83" height="59"></a>
+  <a href="https://vite.dev/guide/"><img src="./assets/skills/vite-icon.svg" alt="Vite" title="Vite" width="83" height="59"></a>
+  <a href="https://redux-toolkit.js.org/"><img src="./assets/skills/redux-toolkit-icon.svg" alt="Redux Toolkit" title="Redux Toolkit" width="83" height="59"></a>
+  <a href="https://zustand.docs.pmnd.rs/"><img src="./assets/skills/zustand-icon.svg" alt="Zustand" title="Zustand" width="83" height="59"></a>
+  <a href="https://tanstack.com/"><img src="./assets/skills/tanstack-icon.svg" alt="TanStack" title="TanStack" width="83" height="59"></a>
+  <a href="https://tailwindcss.com/docs"><img src="./assets/skills/tailwind-icon.svg" alt="Tailwind CSS" title="Tailwind CSS" width="83" height="59"></a>
+  <a href="https://help.syncfusion.com/"><img src="./assets/skills/syncfusion-icon.svg" alt="Syncfusion" title="Syncfusion" width="83" height="59"></a>
+  <a href="https://ui.shadcn.com/docs"><img src="./assets/skills/shadcn-icon.svg" alt="shadcn/ui" title="shadcn/ui" width="83" height="59"></a>
+  <a href="https://reactnative.dev/docs/getting-started"><img src="./assets/skills/react-native-icon.svg" alt="React Native" title="React Native" width="83" height="59"></a>
+  <a href="https://docs.expo.dev/"><img src="./assets/skills/expo-icon.svg" alt="Expo" title="Expo" width="83" height="59"></a>
+</p>
+
+**Backend & Integrations**
+
+<p>
+  <a href="https://docs.nestjs.com/"><img src="./assets/skills/nestjs-icon.svg" alt="NestJS" title="NestJS" width="83" height="59"></a>
+  <a href="https://www.mongodb.com/docs/"><img src="./assets/skills/mongodb-icon.svg" alt="MongoDB" title="MongoDB" width="83" height="59"></a>
+  <a href="https://developers.google.com/maps/documentation"><img src="./assets/skills/google-maps-api-icon.svg" alt="Google Maps API" title="Google Maps API" width="96" height="59"></a>
+</p>
+
+**Design & Tooling**
+
+<p>
+  <a href="https://help.figma.com/"><img src="./assets/skills/figma-icon.svg" alt="Figma" title="Figma" width="83" height="59"></a>
+  <a href="https://platform.claude.com/docs/"><img src="./assets/skills/claude-icon.svg" alt="Claude" title="Claude" width="83" height="59"></a>
+</p>
+
+**Learning**
+
+<p>
+  <a href="https://learn.microsoft.com/dotnet/"><img src="./assets/skills/net-icon.svg" alt=".NET" title=".NET" width="83" height="59"></a>
+  <a href="https://www.postgresql.org/docs/"><img src="./assets/skills/postgresql-icon.svg" alt="PostgreSQL" title="PostgreSQL" width="83" height="59"></a>
+</p>
 
 ## What I’m building
 
