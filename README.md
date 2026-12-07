@@ -14,8 +14,15 @@ I’m a frontend developer working with React and TypeScript. I like building in
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="./assets/skills/javascript-tile.svg" alt="JavaScript" title="JavaScript" width="104" height="74"></a>
   <a href="https://angular.dev/"><img src="./assets/skills/angular-tile.svg" alt="Angular" title="Angular" width="104" height="74"></a>
   <a href="https://learn.microsoft.com/aspnet/core/blazor/"><img src="./assets/skills/blazor-tile.svg" alt="Blazor" title="Blazor" width="104" height="74"></a>
-  <a href="https://redux-toolkit.js.org/"><img src="./assets/skills/redux-toolkit-tile.svg" alt="Redux Toolkit" title="Redux Toolkit" width="104" height="74"></a>
   <a href="https://vite.dev/guide/"><img src="./assets/skills/vite-tile.svg" alt="Vite" title="Vite" width="104" height="74"></a>
+</p>
+
+**State & Data**
+
+<p>
+  <a href="https://redux-toolkit.js.org/"><img src="./assets/skills/redux-toolkit-tile.svg" alt="Redux Toolkit" title="Redux Toolkit" width="104" height="74"></a>
+  <a href="https://zustand.docs.pmnd.rs/"><img src="./assets/skills/zustand-tile.svg" alt="Zustand" title="Zustand" width="104" height="74"></a>
+  <a href="https://tanstack.com/"><img src="./assets/skills/tanstack-tile.svg" alt="TanStack" title="TanStack" width="104" height="74"></a>
 </p>
 
 **UI & Styling**
@@ -39,6 +46,12 @@ I’m a frontend developer working with React and TypeScript. I like building in
   <a href="https://docs.nestjs.com/"><img src="./assets/skills/nestjs-tile.svg" alt="NestJS" title="NestJS" width="104" height="74"></a>
   <a href="https://www.mongodb.com/docs/"><img src="./assets/skills/mongodb-tile.svg" alt="MongoDB" title="MongoDB" width="104" height="74"></a>
   <a href="https://www.postgresql.org/docs/"><img src="./assets/skills/postgresql-tile.svg" alt="PostgreSQL" title="PostgreSQL" width="104" height="74"></a>
+</p>
+
+**APIs & Integrations**
+
+<p>
+  <a href="https://developers.google.com/maps/documentation"><img src="./assets/skills/google-maps-api-tile.svg" alt="Google Maps API" title="Google Maps API" width="120" height="74"></a>
 </p>
 
 **Design & Tooling**
