@@ -45,7 +45,6 @@ I’m a frontend developer working with React and TypeScript. I like building in
 <p>
   <a href="https://docs.nestjs.com/"><img src="./assets/skills/nestjs-tile.svg" alt="NestJS" title="NestJS" width="104" height="74"></a>
   <a href="https://www.mongodb.com/docs/"><img src="./assets/skills/mongodb-tile.svg" alt="MongoDB" title="MongoDB" width="104" height="74"></a>
-  <a href="https://www.postgresql.org/docs/"><img src="./assets/skills/postgresql-tile.svg" alt="PostgreSQL" title="PostgreSQL" width="104" height="74"></a>
 </p>
 
 **APIs & Integrations**
@@ -65,6 +64,7 @@ I’m a frontend developer working with React and TypeScript. I like building in
 
 <p>
   <a href="https://learn.microsoft.com/dotnet/"><img src="./assets/skills/net-tile.svg" alt=".NET" title=".NET" width="104" height="74"></a>
+  <a href="https://www.postgresql.org/docs/"><img src="./assets/skills/postgresql-tile.svg" alt="PostgreSQL" title="PostgreSQL" width="104" height="74"></a>
 </p>
 
 ## What I’m building
