@@ -1,4 +1,4 @@
-![Pixel-art tabby by a candlelit window overlooking a city at night](./assets/cat-window.gif)
+![Pixel-art tabby by a candlelit window overlooking a city at night](./assets/cat-window-clean.gif)
 
 # Hi, I’m Oleksandra.
 
