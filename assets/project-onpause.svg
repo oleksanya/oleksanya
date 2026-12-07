@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="82" viewBox="0 0 540 82" role="img" aria-labelledby="title">
+<title id="title">OnPause: iOS  /  WidgetKit  /  Local-first</title>
+<path d="M9 1H531v4h4v4h4v64h-4v4h-4v4H9v-4H5v-4H1V9h4V5h4z" fill="#362531" stroke="#94604e" stroke-width="2"/>
+<path d="M11 6h61M6 11v18M529 76h-48M534 71V54" stroke="#ffd09e" stroke-width="2" opacity=".3" fill="none"/>
+<path d="M22 15h39v4h4v43h-4v4H22v-4h-4V19h4z" fill="#151422" stroke="#94604e"/>
+<path d="M25 24h32v28H25zm4 4v20h24V28zm7 4h4v11h-4zm9 0h4v11h-4z" fill="#ffd09e" fill-rule="evenodd" shape-rendering="crispEdges"/>
+<text x="84" y="34" fill="#fff4ee" font-family="system-ui, sans-serif" font-weight="700" font-size="24">OnPause</text>
+<text x="85" y="58" fill="#ffd09e" font-family="ui-monospace, monospace" font-size="15">iOS  /  WidgetKit  /  Local-first</text>
+<path d="M503 25h4v4h4v4h-4v4h-4v-4h-4v-4h4zM516 46h4v4h-4zM489 50h3v3h-3z" fill="#ffd09e" opacity=".65"/>
+</svg>

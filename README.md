@@ -6,8 +6,12 @@ I’m a frontend developer working with React and TypeScript. I like building in
 
 ## What I’m building
 
-**Langic** · A mobile vocabulary app for building a personal word bank and practicing the words you want to remember. Built with React Native and Expo.
+![Langic: React Native and Expo](./assets/project-langic.svg)
 
-**OnPause** · A local-first iOS app that helps you pick up unfinished hobbies and projects. Its Home Screen widget brings a pinned project back into view, shows how much time is left, and lets you start a focus session directly from the widget.
+A mobile vocabulary app for building a personal word bank and practicing the words you want to remember.
+
+![OnPause: iOS, WidgetKit, local-first](./assets/project-onpause.svg)
+
+A local-first iOS app that helps you pick up unfinished hobbies and projects. Its Home Screen widget brings a pinned project back into view, shows how much time is left, and lets you start a focus session directly from the widget.
 
 I’m currently getting deeper into .NET and PostgreSQL so I can build more of the systems behind the UI.
