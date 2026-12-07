@@ -9,26 +9,26 @@ I’m a frontend developer working with React and TypeScript. I like building in
 **Frontend**
 
 <p>
-  <a href="https://react.dev/learn"><img src="./assets/skills/react-original.svg" alt="React" title="React" width="44" height="44"></a>
-  <a href="https://www.typescriptlang.org/docs/"><img src="./assets/skills/typescript-original.svg" alt="TypeScript" title="TypeScript" width="44" height="44"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="./assets/skills/javascript-original.svg" alt="JavaScript" title="JavaScript" width="44" height="44"></a>
-  <a href="https://angular.dev/"><img src="./assets/skills/angular-original.svg" alt="Angular" title="Angular" width="44" height="44"></a>
-  <a href="https://redux-toolkit.js.org/"><img src="./assets/skills/redux-original.svg" alt="Redux Toolkit" title="Redux Toolkit" width="44" height="44"></a>
-  <a href="https://vite.dev/guide/"><img src="./assets/skills/vitejs-original.svg" alt="Vite" title="Vite" width="44" height="44"></a>
+  <a href="https://react.dev/learn"><img src="./assets/skills/react-label.svg" alt="React" title="React" width="75" height="36"></a>
+  <a href="https://www.typescriptlang.org/docs/"><img src="./assets/skills/typescript-label.svg" alt="TypeScript" title="TypeScript" width="111" height="36"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="./assets/skills/javascript-label.svg" alt="JavaScript" title="JavaScript" width="112" height="36"></a>
+  <a href="https://angular.dev/"><img src="./assets/skills/angular-label.svg" alt="Angular" title="Angular" width="94" height="36"></a>
+  <a href="https://redux-toolkit.js.org/"><img src="./assets/skills/redux-toolkit-label.svg" alt="Redux Toolkit" title="Redux Toolkit" width="132" height="36"></a>
+  <a href="https://vite.dev/guide/"><img src="./assets/skills/vite-label.svg" alt="Vite" title="Vite" width="64" height="36"></a>
 </p>
 
 **Mobile**
 
 <p>
-  <a href="https://reactnative.dev/docs/getting-started"><img src="./assets/skills/react-original.svg" alt="React Native" title="React Native" width="44" height="44"></a>
-  <a href="https://docs.expo.dev/"><img src="./assets/skills/expo-original.svg" alt="Expo" title="Expo" width="44" height="44"></a>
+  <a href="https://reactnative.dev/docs/getting-started"><img src="./assets/skills/react-native-label.svg" alt="React Native" title="React Native" width="127" height="36"></a>
+  <a href="https://docs.expo.dev/"><img src="./assets/skills/expo-label.svg" alt="Expo" title="Expo" width="68" height="36"></a>
 </p>
 
 **Learning**
 
 <p>
-  <a href="https://learn.microsoft.com/dotnet/"><img src="./assets/skills/dotnetcore-original.svg" alt=".NET" title=".NET" width="44" height="44"></a>
-  <a href="https://www.postgresql.org/docs/"><img src="./assets/skills/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="44" height="44"></a>
+  <a href="https://learn.microsoft.com/dotnet/"><img src="./assets/skills/net-label.svg" alt=".NET" title=".NET" width="68" height="36"></a>
+  <a href="https://www.postgresql.org/docs/"><img src="./assets/skills/postgresql-label.svg" alt="PostgreSQL" title="PostgreSQL" width="118" height="36"></a>
 </p>
 
 ## What I’m building
